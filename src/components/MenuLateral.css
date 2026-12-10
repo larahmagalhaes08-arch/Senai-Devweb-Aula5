@@ -1,0 +1,64 @@
+.menu-lateral {
+  width: 235px;
+  min-height: calc(100vh - 70px);
+  background-color: #ffffff;
+  border-right: 1px solid #e9d5ff;
+  box-shadow: 4px 0 14px rgba(88, 28, 135, 0.08);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-lateral h2 {
+  color: #5b21b6;
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.menu-lateral li {
+  margin-bottom: 14px;
+}
+
+.menu-lateral a {
+  text-decoration: none;
+  color: #3b285c;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+  padding: 11px 14px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-lateral a:hover {
+  background-color: #f3e8ff;
+  color: #4c1d95;
+  box-shadow: 0 2px 6px rgba(107, 33, 168, 0.12);
+}
+
+.menu-lateral button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 24px;
+  background-color: #7e22ce;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(126, 34, 206, 0.22);
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-lateral button:hover {
+  background-color: #6b21a8;
+  box-shadow: 0 6px 14px rgba(107, 33, 168, 0.3);
+}

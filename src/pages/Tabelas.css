@@ -1,0 +1,62 @@
+.cabecalho-pagina {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.cabecalho-pagina h1 {
+  font-size: 26px;
+  color: #6d28d9;
+}
+
+.tabela-clinica {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ede9fe;
+  box-shadow: 0 6px 18px rgba(91, 33, 182, 0.09);
+}
+
+.tabela-clinica th,
+.tabela-clinica td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #f3e8ff;
+}
+
+.tabela-clinica th {
+  background-color: #ede9fe;
+  color: #4c1d95;
+  font-weight: 600;
+}
+
+.tabela-clinica tbody tr:hover {
+  background-color: #faf5ff;
+}
+
+.botao-acao {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #7e22ce;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.botao-acao:hover {
+  background-color: #6b21a8;
+}
+
+.botao-excluir {
+  background-color: #be185d;
+}
+
+.botao-excluir:hover {
+  background-color: #9d174d;
+}
